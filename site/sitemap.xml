@@ -1,0 +1,9 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Índice de todas as páginas do projeto: é este que se envia ao Search Console. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>{{ "/sitemap-home.xml" | absolute_url }}</loc></sitemap>
+  <sitemap><loc>{{ "/docs/sitemap.xml" | absolute_url }}</loc></sitemap>
+</sitemapindex>

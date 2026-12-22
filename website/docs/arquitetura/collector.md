@@ -5,7 +5,7 @@ sidebar_position: 5
 
 # `brnews/collector.py` — orquestração e escrita
 
-Amarra [`feedlist`](feedlist), [`fetcher`](fetcher) e [`parsers`](parsers): baixa
+Amarra [`feedlist`](feedlist.md), [`fetcher`](fetcher.md) e [`parsers`](parsers.md): baixa
 todos os feeds em paralelo, monta os registros finais e grava as três saídas
 (`news-*.jsonl`, `.report.json`, `index.jsonl`).
 
@@ -70,7 +70,7 @@ sequenceDiagram
 
 ## `_build_record` — o registro final
 
-Monta o dict com [os ~27 campos do esquema](../dados/formato): `schema_version`,
+Monta o dict com [os ~27 campos do esquema](../dados/formato.md): `schema_version`,
 identificação do feed (`feed_*`, de `Feed.as_dict()`), a notícia em si, e os
 metadados `language` (padrão `pt-BR`), `source_domain` (host do link, sem `www.`),
 `fetch_route`, `fetch_via` e `parser`.

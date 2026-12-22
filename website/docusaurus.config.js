@@ -1,5 +1,5 @@
 // @ts-check
-// Documentação do brnews-db — servida em https://<usuario>.github.io/brnews-db/docs/
+// Documentação do brnews-db — servida em https://pato.is-a.dev/brnews-db/docs/
 // A página inicial do projeto (em /brnews-db/) é um site Jekyll separado (pasta site/).
 
 import { themes as prismThemes } from 'prism-react-renderer';
@@ -14,10 +14,15 @@ const config = {
     v4: true,
   },
 
-  // URL de produção (GitHub Pages do repositório).
-  url: 'https://havaianasdestruido.github.io',
+  // URL de produção: GitHub Pages sob o domínio próprio. É a base das tags
+  // canonical, og:url, hreflang e do sitemap.xml.
+  url: 'https://pato.is-a.dev',
   // O Docusaurus vive SOMENTE em /docs; a raiz /brnews-db/ é o site Jekyll.
   baseUrl: '/brnews-db/docs/',
+  // O GitHub Pages redireciona (301) /pagina para /pagina/. Com a barra final,
+  // canonical e sitemap apontam direto para a URL que responde 200. Por isso,
+  // links entre docs devem usar o caminho do arquivo (com `.md`).
+  trailingSlash: true,
 
   organizationName: 'havaianasdestruido',
   projectName: 'brnews-db',
@@ -75,7 +80,7 @@ const config = {
             label: 'Documentação',
           },
           {
-            href: 'https://havaianasdestruido.github.io/brnews-db/',
+            href: 'https://pato.is-a.dev/brnews-db/',
             label: 'Início',
             position: 'right',
           },
@@ -102,7 +107,7 @@ const config = {
             items: [
               {
                 label: 'Página inicial (Jekyll)',
-                href: 'https://havaianasdestruido.github.io/brnews-db/',
+                href: 'https://pato.is-a.dev/brnews-db/',
               },
               {
                 label: 'Repositório no GitHub',

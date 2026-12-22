@@ -69,7 +69,7 @@ jq -r '.feed_name' data/2026/news-*.jsonl | sort | uniq -c | sort -rn</code></pr
     <p>
       O esquema completo (27 campos) e receitas com <code>jq</code>, Python e pandas
       estão na
-      <a href="{{ site.baseurl }}{{ site.docs_path }}dados/formato">documentação dos dados</a>.
+      <a href="{{ site.baseurl }}{{ site.docs_path }}dados/formato/">documentação dos dados</a>.
     </p>
   </div>
 </section>
@@ -78,15 +78,15 @@ jq -r '.feed_name' data/2026/news-*.jsonl | sort | uniq -c | sort -rn</code></pr
   <div class="container">
     <h2>Documentação completa</h2>
     <div class="cards">
-      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}guia/instalacao">
+      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}guia/instalacao/">
         <h3>Guia de uso →</h3>
         <p>Instalação, referência da CLI, formato do <code>rss.txt</code> e configuração de proxies.</p>
       </a>
-      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}arquitetura/visao-geral">
+      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}arquitetura/visao-geral/">
         <h3>Arquitetura →</h3>
         <p>O código, módulo por módulo: <code>feedlist</code>, <code>fetcher</code>, <code>parsers</code> e <code>collector</code>.</p>
       </a>
-      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}automacao/weekly-news">
+      <a class="card card-link" href="{{ site.baseurl }}{{ site.docs_path }}automacao/weekly-news/">
         <h3>Automação →</h3>
         <p>Os workflows do GitHub Actions: coleta semanal, CI e a publicação deste site.</p>
       </a>

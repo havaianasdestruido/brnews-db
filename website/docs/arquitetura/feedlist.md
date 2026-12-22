@@ -5,7 +5,7 @@ sidebar_position: 2
 
 # `brnews/feedlist.py` — leitura da lista de feeds
 
-Responsável por transformar [`rss.txt`](../guia/rss-txt) em uma lista de objetos
+Responsável por transformar [`rss.txt`](../guia/rss-txt.md) em uma lista de objetos
 `Feed` normalizados. É o módulo mais simples do pacote (~130 linhas) e não tem
 nenhuma dependência externa.
 

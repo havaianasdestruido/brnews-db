@@ -5,7 +5,7 @@ sidebar_position: 4
 
 # `brnews/parsers.py` — normalização do conteúdo
 
-Converte o que o [`fetcher`](fetcher) baixou em itens de notícia uniformes
+Converte o que o [`fetcher`](fetcher.md) baixou em itens de notícia uniformes
 (dicts prontos para virar linhas do JSONL). Há três parsers, todos devolvendo um
 `ParsedFeed`:
 

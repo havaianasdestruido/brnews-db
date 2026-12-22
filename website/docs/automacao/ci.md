@@ -12,7 +12,7 @@ Valida o coletor a cada mudança relevante: push que toque em `scripts/**`,
 ## Job `testes` (offline)
 
 1. Python 3.11 + dependências (com cache de pip);
-2. `python -m unittest discover -s tests -v` — os [testes](../testes) rodam 100%
+2. `python -m unittest discover -s tests -v` — os [testes](../testes.md) rodam 100%
    offline, com fixtures;
 3. **validação de `rss.txt`**: carrega a lista com `brnews.feedlist.load_feeds` e
    falha se não houver nenhum feed válido:

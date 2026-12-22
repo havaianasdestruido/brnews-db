@@ -8,7 +8,7 @@ sidebar_position: 3
 Cliente HTTP que tenta várias "rotas" até conseguir um conteúdo **válido**. Existe
 porque muitos portais brasileiros bloqueiam (403/429/Cloudflare) os IPs de datacenter
 dos runners do GitHub Actions. Visão de usuário em
-[Proxies e rotas](../guia/proxies); aqui, a visão de código.
+[Proxies e rotas](../guia/proxies.md); aqui, a visão de código.
 
 ## Peças principais
 

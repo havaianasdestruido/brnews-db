@@ -71,7 +71,7 @@ data/index.jsonl                                 # ganha +1 linha (histórico)
 :::tip
 Vários portais brasileiros bloqueiam IPs de datacenter. Rodando da sua máquina
 residencial a rota `direct` costuma bastar; no CI é recomendável configurar
-[proxies](proxies).
+[proxies](proxies.md).
 :::
 
 ## Rodando os testes
@@ -82,4 +82,4 @@ Os testes são 100% offline (usam fixtures em `tests/fixtures/`):
 python -m unittest discover -s tests -v
 ```
 
-Mais detalhes em [Testes](../testes).
+Mais detalhes em [Testes](../testes.md).
