@@ -13,8 +13,8 @@ fixtures de `tests/fixtures/`.
 python -m unittest discover -s tests -v
 ```
 
-Eles rodam em dois momentos no CI: no job `testes` do [`ci.yml`](automacao/ci) e
-**antes de cada coleta real** no [`weekly-news.yml`](automacao/weekly-news) — a
+Eles rodam em dois momentos no CI: no job `testes` do [`ci.yml`](automacao/ci.md) e
+**antes de cada coleta real** no [`weekly-news.yml`](automacao/weekly-news.md) — a
 coleta nem começa se o coletor estiver quebrado.
 
 ## Infraestrutura de teste

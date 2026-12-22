@@ -7,7 +7,7 @@ sidebar_position: 1
 
 O coletor é um pacote Python pequeno (`scripts/brnews/`, ~1.600 linhas) com quatro
 módulos de responsabilidade única, amarrados por uma CLI
-([`scripts/collect_news.py`](../guia/cli)).
+([`scripts/collect_news.py`](../guia/cli.md)).
 
 ```mermaid
 flowchart TB
@@ -69,13 +69,13 @@ flowchart TB
   threads com sessão por thread (`threading.local`) mantém o código legível.
 * **Segurança no CI.** O job que acessa a internet roda **sem token de escrita**
   (`persist-credentials: false`); só o job de publicação, que não acessa rede
-  externa, recebe `contents: write`. Veja [Coleta semanal](../automacao/weekly-news).
+  externa, recebe `contents: write`. Veja [Coleta semanal](../automacao/weekly-news.md).
 
 ## Páginas desta seção
 
 | Página | Módulo | Conteúdo |
 | --- | --- | --- |
-| [feedlist](feedlist) | `scripts/brnews/feedlist.py` | formato de `rss.txt`, `Feed`, slugs |
-| [fetcher](fetcher) | `scripts/brnews/fetcher.py` | rotas, `ProxyPool`, espelhos, anti-bloqueio |
-| [parsers](parsers) | `scripts/brnews/parsers.py` | RSS/Atom, JSON-LD, cards, Markdown, limpeza |
-| [collector](collector) | `scripts/brnews/collector.py` | orquestração, dedupe, escrita, relatórios |
+| [feedlist](feedlist.md) | `scripts/brnews/feedlist.py` | formato de `rss.txt`, `Feed`, slugs |
+| [fetcher](fetcher.md) | `scripts/brnews/fetcher.py` | rotas, `ProxyPool`, espelhos, anti-bloqueio |
+| [parsers](parsers.md) | `scripts/brnews/parsers.py` | RSS/Atom, JSON-LD, cards, Markdown, limpeza |
+| [collector](collector.md) | `scripts/brnews/collector.py` | orquestração, dedupe, escrita, relatórios |

@@ -37,7 +37,7 @@ de escrever no repositório.
 5. empacota o snapshot + relatório + a última linha do índice e sobe como
    **artifact** (`coleta-<run_id>`, retenção de 90 dias);
 6. o secret opcional `PROXY_LIST` vira a lista de proxies
-   ([detalhes](../guia/proxies)).
+   ([detalhes](../guia/proxies.md)).
 
 ## Job `publicar` (append-only)
 

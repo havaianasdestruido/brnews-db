@@ -9,8 +9,8 @@ O GitHub Pages do projeto combina **dois geradores**:
 
 | Caminho | Gerador | Fonte |
 | --- | --- | --- |
-| `https://<usuario>.github.io/brnews-db/` | **Jekyll** | `site/` |
-| `https://<usuario>.github.io/brnews-db/docs/` | **Docusaurus** | `website/` |
+| `https://pato.is-a.dev/brnews-db/` | **Jekyll** | `site/` |
+| `https://pato.is-a.dev/brnews-db/docs/` | **Docusaurus** | `website/` |
 
 A página inicial (vitrine do projeto) é Jekyll; **toda a documentação** — este site —
 é Docusaurus, montado sob `/docs`.
@@ -36,6 +36,17 @@ flowchart LR
 
 Dispara em push na `main` que toque em `site/**`, `website/**` ou no próprio
 workflow — e também manualmente (`workflow_dispatch`).
+
+## Canonical e sitemap
+
+O domínio próprio (`pato.is-a.dev`) vem do site de usuário; este repositório continua
+em `/brnews-db/` e **não** deve ter arquivo `CNAME`. As tags `canonical` saem de
+`url` + `baseurl` (Jekyll, `site/_config.yml`) e de `url` + `baseUrl` (Docusaurus,
+`website/docusaurus.config.js`), sempre com barra final — a URL que o GitHub Pages
+entrega sem redirecionar.
+
+O sitemap do projeto é `https://pato.is-a.dev/brnews-db/sitemap.xml`, um índice que
+reúne a página inicial e toda a documentação.
 
 ## Ativação (uma vez só)
 

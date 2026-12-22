@@ -11,7 +11,7 @@ sidebar_position: 1
 RSS/Atom (e de algumas páginas HTML) de veículos brasileiros.
 
 Toda **segunda-feira às 00:00 UTC** (domingo, 21:00 em Brasília) um workflow do GitHub
-Actions percorre **todos** os feeds listados em [`rss.txt`](guia/rss-txt), normaliza o que
+Actions percorre **todos** os feeds listados em [`rss.txt`](guia/rss-txt.md), normaliza o que
 encontra e grava um arquivo **JSONL novo** em `data/`. Arquivos antigos nunca são
 sobrescritos nem apagados — o acervo só cresce.
 
@@ -46,11 +46,11 @@ brnews-db/
 
 | Componente | O que faz |
 | --- | --- |
-| [`feedlist`](arquitetura/feedlist) | Lê `rss.txt` e transforma cada linha em um `Feed` com nome, slug, grupo, seção e tipo (`rss`/`html`). |
-| [`fetcher`](arquitetura/fetcher) | Baixa cada URL tentando, em ordem, `direct` → `proxy` → `mirror`, com rodízio de proxies e validação de conteúdo. |
-| [`parsers`](arquitetura/parsers) | Normaliza o conteúdo baixado (RSS/Atom via `feedparser`; HTML via JSON-LD, cards e links; Markdown de espelhos). |
-| [`collector`](arquitetura/collector) | Orquestra o download em paralelo, deduplica, aplica filtros e grava `news-*.jsonl`, `.report.json` e `index.jsonl`. |
-| [`collect_news.py`](guia/cli) | CLI que amarra tudo: argumentos, proxies, rotas e saídas para o GitHub Actions. |
+| [`feedlist`](arquitetura/feedlist.md) | Lê `rss.txt` e transforma cada linha em um `Feed` com nome, slug, grupo, seção e tipo (`rss`/`html`). |
+| [`fetcher`](arquitetura/fetcher.md) | Baixa cada URL tentando, em ordem, `direct` → `proxy` → `mirror`, com rodízio de proxies e validação de conteúdo. |
+| [`parsers`](arquitetura/parsers.md) | Normaliza o conteúdo baixado (RSS/Atom via `feedparser`; HTML via JSON-LD, cards e links; Markdown de espelhos). |
+| [`collector`](arquitetura/collector.md) | Orquestra o download em paralelo, deduplica, aplica filtros e grava `news-*.jsonl`, `.report.json` e `index.jsonl`. |
+| [`collect_news.py`](guia/cli.md) | CLI que amarra tudo: argumentos, proxies, rotas e saídas para o GitHub Actions. |
 
 ## Fluxo resumido
 
@@ -67,11 +67,11 @@ flowchart LR
 
 ## Por onde começar
 
-- Quer **usar os dados**? Veja o [formato do JSONL](dados/formato) e as
-  [receitas com `jq` e Python](dados/receitas).
+- Quer **usar os dados**? Veja o [formato do JSONL](dados/formato.md) e as
+  [receitas com `jq` e Python](dados/receitas.md).
 - Quer **rodar o coletor** na sua máquina? Comece pela
-  [instalação](guia/instalacao) e pela [referência da CLI](guia/cli).
+  [instalação](guia/instalacao.md) e pela [referência da CLI](guia/cli.md).
 - Quer **adicionar um feed**? É uma linha em `rss.txt` — veja
-  [a lista de feeds](guia/rss-txt) e o [guia de contribuição](contribuindo).
-- Quer **entender o código**? A seção [Arquitetura](arquitetura/visao-geral)
+  [a lista de feeds](guia/rss-txt.md) e o [guia de contribuição](contribuindo.md).
+- Quer **entender o código**? A seção [Arquitetura](arquitetura/visao-geral.md)
   percorre módulo por módulo.

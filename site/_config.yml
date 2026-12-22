@@ -4,8 +4,8 @@ description: >-
   páginas HTML). Toda segunda-feira um snapshot JSONL novo — o acervo só cresce.
 lang: pt-BR
 
-# Publicado em https://havaianasdestruido.github.io/brnews-db/
-url: "https://havaianasdestruido.github.io"
+# Publicado em https://pato.is-a.dev/brnews-db/ (url + baseurl formam a canonical)
+url: "https://pato.is-a.dev"
 baseurl: "/brnews-db"
 
 # Links usados pelo layout

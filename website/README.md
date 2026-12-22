@@ -1,7 +1,7 @@
 # website/ — documentação (Docusaurus)
 
 Documentação completa do brnews-db, publicada em
-`https://<usuario>.github.io/brnews-db/docs/` pelo workflow
+`https://pato.is-a.dev/brnews-db/docs/` pelo workflow
 [`pages.yml`](../.github/workflows/pages.yml). A página inicial do projeto (em
 `/brnews-db/`) é um site [Jekyll](../site) separado — o Docusaurus vive **somente**
 sob `/docs` (`baseUrl: /brnews-db/docs/`).
@@ -19,5 +19,7 @@ npm run serve    # serve o build de produção
 
 * Conteúdo: `docs/**/*.md` (Markdown/MDX; diagramas em Mermaid habilitados);
 * Navegação: `sidebars.js`;
+* Links entre docs: sempre com o caminho do arquivo e a extensão
+  (`[CLI](../guia/cli.md)`); sem `.md`, o link quebra por causa do `trailingSlash`;
 * Configuração (título, navbar, rodapé, baseUrl): `docusaurus.config.js`;
 * Tema/cores: `src/css/custom.css`.

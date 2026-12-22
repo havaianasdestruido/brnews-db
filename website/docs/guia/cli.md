@@ -6,7 +6,7 @@ sidebar_position: 2
 # Referência da CLI (`collect_news.py`)
 
 `scripts/collect_news.py` é o único ponto de entrada do coletor. Ele monta o
-[`Fetcher`](../arquitetura/fetcher) e o [`Collector`](../arquitetura/collector) a partir
+[`Fetcher`](../arquitetura/fetcher.md) e o [`Collector`](../arquitetura/collector.md) a partir
 dos argumentos abaixo, roda a coleta e emite as saídas usadas pelo GitHub Actions
 (`$GITHUB_OUTPUT`, `$GITHUB_STEP_SUMMARY` e anotações `::notice`/`::warning`).
 
@@ -18,7 +18,7 @@ python scripts/collect_news.py [opções]
 
 | Opção | Padrão | Descrição |
 | --- | --- | --- |
-| `--feeds-file` | `rss.txt` | Arquivo com a lista de feeds ([formato](rss-txt)). |
+| `--feeds-file` | `rss.txt` | Arquivo com a lista de feeds ([formato](rss-txt.md)). |
 | `--output-dir` | `data/` | Diretório dos snapshots (`<ano>/news-*.jsonl`). |
 | `--dry-run` | — | Coleta, mas **não escreve nenhum arquivo** (nem `index.jsonl`). |
 | `--gzip` | — | Grava `news-*.jsonl.gz` em vez de `.jsonl`. |
@@ -58,7 +58,7 @@ python scripts/collect_news.py [opções]
 
 Proxies também podem vir das variáveis de ambiente `BRNEWS_PROXIES`, `PROXY_LIST`,
 `PROXIES` e das variáveis padrão (`HTTPS_PROXY`, `HTTP_PROXY`, `ALL_PROXY`).
-Detalhes em [Proxies e rotas](proxies).
+Detalhes em [Proxies e rotas](proxies.md).
 
 ## Códigos de saída
 

@@ -15,7 +15,7 @@ até conseguir um conteúdo **válido** (um feed com itens, não uma página de 
    que buscam a URL por nós.
 
 A ordem é configurável com `--route-order` (CLI) ou pela entrada `route_order` do
-workflow. A implementação está em [`fetcher.py`](../arquitetura/fetcher).
+workflow. A implementação está em [`fetcher.py`](../arquitetura/fetcher.md).
 
 ## De onde vêm os proxies
 

@@ -19,7 +19,7 @@ https://exemplo.com/rss                      # linha só com URL também vale
 # comentários e linhas em branco são ignorados
 ```
 
-Regras (implementadas em [`feedlist.parse_line`](../arquitetura/feedlist)):
+Regras (implementadas em [`feedlist.parse_line`](../arquitetura/feedlist.md)):
 
 * O **primeiro `|`** separa o nome da URL; o nome é exatamente o que aparece no campo
   `feed_name` dos dados.

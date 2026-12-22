@@ -1,6 +1,6 @@
 # site/ — página inicial (Jekyll)
 
-Landing page do projeto, publicada em `https://<usuario>.github.io/brnews-db/` pelo
+Landing page do projeto, publicada em `https://pato.is-a.dev/brnews-db/` pelo
 workflow [`pages.yml`](../.github/workflows/pages.yml) (o action oficial
 `actions/jekyll-build-pages`, o mesmo ambiente do GitHub Pages clássico — por isso
 não há `Gemfile`).
@@ -24,6 +24,8 @@ site/
 ├── _config.yml           # título, baseurl, links usados pelo layout
 ├── _layouts/default.html # layout único (topbar + conteúdo + rodapé)
 ├── index.html            # a landing page
+├── sitemap.xml           # índice: sitemap-home.xml + docs/sitemap.xml
+├── sitemap-home.xml      # a landing page, para o Google
 └── assets/
     ├── css/style.css
     └── img/logo.svg
