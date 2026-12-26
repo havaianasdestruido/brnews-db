@@ -1,6 +1,7 @@
 ---
 title: Contribuindo
 sidebar_position: 7
+description: "Como contribuir com o brnews-db: adicionar um feed ao rss.txt, testar com --dry-run e abrir o pull request."
 ---
 
 # Contribuindo

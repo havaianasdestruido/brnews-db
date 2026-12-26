@@ -1,6 +1,7 @@
 ---
 title: "collector — orquestração"
 sidebar_position: 5
+description: "collector.py orquestra feedlist, fetcher e parsers: baixa todos os feeds em paralelo, monta os registros e grava as saídas JSONL."
 ---
 
 # `brnews/collector.py` — orquestração e escrita
