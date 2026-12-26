@@ -1,6 +1,7 @@
 ---
 title: Site e documentação (pages.yml)
 sidebar_position: 3
+description: "Como o GitHub Pages do brnews-db combina Jekyll (vitrine) e Docusaurus (documentação) no workflow pages.yml."
 ---
 
 # `pages.yml` — publicação do site (Jekyll + Docusaurus)

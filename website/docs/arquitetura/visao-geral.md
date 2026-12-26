@@ -1,5 +1,5 @@
 ---
-title: Visão geral
+title: Visão geral da arquitetura
 sidebar_position: 1
 ---
 
